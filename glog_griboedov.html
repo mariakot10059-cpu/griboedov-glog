@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>А. С. Грибоедов — интерактивный глог</title>
+<style>
+:root{--ink:#243047;--muted:#58647a;--paper:#fbf7ef;--card:#fffdf9;--gold:#b7833e;--wine:#743d48;--line:#e7dccb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Georgia,"Times New Roman",serif}
+a{color:#7a3d48;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#a46b2f}
+.hero{padding:64px 22px 54px;text-align:center;color:#fff;background:linear-gradient(135deg,#26354d,#5b3c48)}
+.kicker{letter-spacing:.18em;text-transform:uppercase;font:600 12px/1.4 Arial,sans-serif;color:#e8c994}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.05;margin:16px auto;max-width:900px}
+.subtitle{max-width:700px;margin:0 auto;color:#f3e8d8;font-size:19px}
+.hero-note{margin:26px auto 0;padding:12px 18px;max-width:650px;border:1px solid #ffffff55;border-radius:30px;font:14px Arial,sans-serif;color:#f8eddf}
+nav{position:sticky;top:0;z-index:5;background:#fffdf9ed;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+nav a{font:600 13px Arial,sans-serif;text-decoration:none;padding:7px 10px;border-radius:20px;color:var(--ink)}
+nav a:hover{background:#f0e5d5}
+main{max-width:1100px;margin:auto;padding:28px 20px 70px}
+.intro{max-width:820px;margin:10px auto 38px;text-align:center;color:var(--muted);font-size:18px}
+.section{margin:42px 0}
+.section-head{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.num{width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#eadcc7;color:#704b35;font:700 15px Arial,sans-serif;flex:none}
+h2{font-size:clamp(25px,4vw,34px);line-height:1.15;margin:0}
+h3{font-size:21px;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:21px;box-shadow:0 5px 18px #3c2d1609}
+.card p{margin:8px 0;color:var(--muted)}
+.tag{display:inline-block;font:700 11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8a6136;background:#f4eadb;padding:5px 9px;border-radius:20px;margin-bottom:10px}
+.link{display:inline-flex;align-items:center;gap:7px;margin-top:12px;font:700 14px Arial,sans-serif;text-decoration:none}
+.link:after{content:"↗";font-size:17px}
+.timeline{border-left:2px solid #d8bd96;margin:12px 0 0 10px;padding-left:22px}
+.event{position:relative;padding:0 0 20px}
+.event:before{content:"";position:absolute;left:-29px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--gold);border:3px solid var(--paper)}
+.year{font:700 14px Arial,sans-serif;color:#94652f}
+.quote{margin:18px 0;padding:22px 25px;border-left:4px solid var(--gold);background:#f3eadc;border-radius:0 14px 14px 0;font-size:20px;font-style:italic}
+.quote small{display:block;margin-top:8px;font:13px Arial,sans-serif;color:var(--muted);font-style:normal}
+.feature{background:linear-gradient(120deg,#f1e5d5,#fbf7ef);border:1px solid #e6d6c1;border-radius:18px;padding:24px}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:24px;padding:7px 12px;margin:5px 5px 0 0;font:13px Arial,sans-serif;color:#5a4a3b;background:#fffaf2}
+.callout{padding:18px 20px;border-radius:14px;background:#29374e;color:#fff;margin-top:16px}
+.callout strong{color:#f0cb8c}
+footer{text-align:center;background:#26354d;color:#e9dfd2;padding:30px 20px;font:13px Arial,sans-serif}
+footer a{color:#f2ce94}
+@media(max-width:600px){.hero{padding:48px 18px}.intro{text-align:left}nav{justify-content:flex-start}.card{padding:18px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="kicker">Интерактивная литературная выставка</div>
+  <h1>Александр Сергеевич<br>Грибоедов</h1>
+  <p class="subtitle">Жизнь, творчество и комедия, опередившая своё время</p>
+  <div class="hero-note">1795–1829 · писатель · драматург · дипломат · композитор</div>
+</header>
+<nav aria-label="Навигация по глогу">
+  <a href="#bio">Биография</a><a href="#writer">Творчество</a><a href="#comedy">«Горе от ума»</a>
+  <a href="#read">Читать</a><a href="#watch">Смотреть</a><a href="#music">Музыка</a><a href="#check">Проверь себя</a>
+</nav>
+<main>
+<p class="intro">Приглашаем пройти по страницам жизни Грибоедова — человека необычайных способностей, чья литературная известность связана прежде всего с одной комедией, ставшей важнейшим произведением русской драматургии.</p>
+
+<section class="section" id="bio">
+  <div class="section-head"><span class="num">01</span><h2>Жизненный путь</h2></div>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">Биография</span>
+      <h3>От Москвы до Тегерана</h3>
+      <p>Узнайте о происхождении, образовании, дипломатической службе, литературном окружении и трагической гибели писателя.</p>
+      <a class="link" href="https://history.ru/read/biographies/aleksandr-griboedov" target="_blank" rel="noopener noreferrer">Открыть биографию на History.ru</a>
+    </article>
+    <article class="card">
+      <span class="tag">Ключевые даты</span>
+      <h3>Краткая хронология</h3>
+      <div class="timeline">
+        <div class="event"><div class="year">1795</div>Рождение Александра Сергеевича Грибоедова в Москве.</div>
+        <div class="event"><div class="year">Начало XIX века</div>Учёба, знакомство с литературной и театральной жизнью эпохи.</div>
+        <div class="event"><div class="year">1820-е годы</div>Дипломатическая деятельность на Кавказе и в Персии; работа над комедией «Горе от ума».</div>
+        <div class="event"><div class="year">1829</div>Гибель Грибоедова в Тегеране во время нападения на российскую дипломатическую миссию.</div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="writer">
+  <div class="section-head"><span class="num">02</span><h2>Грибоедов — не только драматург</h2></div>
+  <div class="grid">
+    <article class="card"><h3>Литература</h3><p>Писал комедии, стихотворения и драматические произведения. Его язык отличают точность, афористичность и выразительная разговорная интонация.</p></article>
+    <article class="card"><h3>Дипломатия</h3><p>Служил на дипломатическом поприще, участвовал в работе российской миссии в Персии. Опыт службы расширял его представления о политике и обществе.</p></article>
+    <article class="card"><h3>Музыка</h3><p>Грибоедов был талантливым пианистом и композитором. До нас дошли, в частности, два его вальса для фортепиано.</p></article>
+  </div>
+  <div class="quote">«Счастливые часов не наблюдают».<small>А. С. Грибоедов. «Горе от ума»</small></div>
+</section>
+
+<section class="section" id="comedy">
+  <div class="section-head"><span class="num">03</span><h2>«Горе от ума»: комедия о конфликте эпох</h2></div>
+  <div class="feature">
+    <p>Комедия показывает столкновение свободной мысли с привычками и ценностями московского дворянского общества. Через спор Чацкого с фамусовским кругом автор поднимает вопросы образования, служения, чести, лицемерия, общественного мнения и личной свободы.</p>
+    <h3>На что обратить внимание при чтении?</h3>
+    <span class="pill">Чацкий и фамусовское общество</span><span class="pill">«Век нынешний» и «век минувший»</span><span class="pill">Любовная интрига</span><span class="pill">Речь персонажей</span><span class="pill">Комическое и трагическое</span>
+    <p style="margin-top:18px">Прочитайте литературоведческую статью, чтобы глубже разобраться в конфликте, героях и художественном своеобразии пьесы.</p>
+    <a class="link" href="https://polka.academy/articles/517" target="_blank" rel="noopener noreferrer">Статья о комедии на «Полке»</a>
+  </div>
+</section>
+
+<section class="section" id="read">
+  <div class="section-head"><span class="num">04</span><h2>Откройте текст произведения</h2></div>
+  <div class="card">
+    <span class="tag">Полный текст</span>
+    <h3>А. С. Грибоедов — «Горе от ума»</h3>
+    <p>Читайте комедию по действиям, следите за развитием конфликта и обращайте внимание на реплики, которые стали крылатыми выражениями.</p>
+    <a class="link" href="https://ilibrary.ru/text/5/p.1/index.html" target="_blank" rel="noopener noreferrer">Перейти к тексту на ilibrary.ru</a>
+  </div>
+</section>
+
+<section class="section" id="watch">
+  <div class="section-head"><span class="num">05</span><h2>Смотрим и обсуждаем</h2></div>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">Видеоурок</span><h3>Жизнь и творчество Грибоедова</h3>
+      <p>Закрепите основные сведения о писателе и его произведении в формате видеоурока.</p>
+      <a class="link" href="https://rutube.ru/video/871314bbe9c816566e3f4ef1829ab800/" target="_blank" rel="noopener noreferrer">Смотреть видеоурок на RUTUBE</a>
+    </article>
+    <article class="card">
+      <span class="tag">Театр</span><h3>«Горе от ума» — спектакль</h3>
+      <p>Сравните собственное представление о героях с актёрским воплощением. Обратите внимание на интонации, жесты и сценическое решение.</p>
+      <a class="link" href="https://rutube.ru/video/1850e74f36153bde2276e8886e8e6ce1/" target="_blank" rel="noopener noreferrer">Посмотреть спектакль на RUTUBE</a>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="music">
+  <div class="section-head"><span class="num">06</span><h2>Музыкальная страница</h2></div>
+  <div class="card">
+    <span class="tag">Грибоедов-композитор</span>
+    <h3>Вальс ми минор</h3>
+    <p>Послушайте музыкальное произведение Грибоедова. Подумайте, какие настроение и образ возникают у вас при прослушивании. Чем музыкальная выразительность отличается от выразительности литературного текста?</p>
+    <a class="link" href="https://rutube.ru/video/2624412587bb9ff1f09f5826cc7958ad/" target="_blank" rel="noopener noreferrer">Слушать вальс на RUTUBE</a>
+  </div>
+</section>
+
+<section class="section" id="check">
+  <div class="section-head"><span class="num">07</span><h2>Проверьте себя</h2></div>
+  <div class="grid">
+    <article class="card"><h3>Вопрос 1</h3><p>В каких двух сферах, помимо литературы, проявил себя Грибоедов?</p><p><strong>Подумайте:</strong> какую роль в его жизни сыграли дипломатическая служба и музыка?</p></article>
+    <article class="card"><h3>Вопрос 2</h3><p>В чём заключается основной общественный конфликт комедии «Горе от ума»?</p><p><strong>Подумайте:</strong> почему Чацкий оказывается чужим в фамусовском обществе?</p></article>
+    <article class="card"><h3>Вопрос 3</h3><p>Почему произведение называют комедией, хотя в нём есть драматические и даже трагические мотивы?</p><p><strong>Подумайте:</strong> как сочетаются смех, сатира и серьёзные общественные вопросы?</p></article>
+  </div>
+  <div class="callout"><strong>Творческое задание</strong><br>Выберите одну цитату из «Горя от ума», которая кажется вам актуальной сегодня. Объясните её смысл и приведите пример ситуации, в которой она могла бы прозвучать.</div>
+</section>
+
+<section class="section">
+  <div class="section-head"><span class="num">08</span><h2>Итог</h2></div>
+  <p class="intro">Александр Сергеевич Грибоедов оставил заметный след в русской культуре. Его комедия продолжает звучать современно, потому что вопросы свободы мысли, общественных предрассудков, образования и человеческого достоинства не теряют значения.</p>
+</section>
+</main>
+<footer>
+  <p>Интерактивный учебный глог «А. С. Грибоедов: жизнь и творчество»</p>
+  <p>Материалы и ссылки предназначены для образовательного использования. Видеоматериалы и тексты размещены на внешних ресурсах и открываются в новой вкладке.</p>
+</footer>
+</body>
+</html>
